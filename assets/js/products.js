@@ -2,38 +2,38 @@
 const LEATHER_PRODUCTS = [
   // ---- BELTS ----
   { id: "belt-mailed", name: "Mailed Belt", cat: "belts",
-    price: 1600, oldPrice: 2000, img: "light/p6-belt-18-v2.webp",
-    gallery: ["light/p6-belt-18-v2.webp","light/p6-belt-21-v2.webp"],
+    price: 1600, oldPrice: 2000, img: "belts/p6-belt-18-v2.webp",
+    gallery: ["belts/p6-belt-18-v2.webp","belts/p6-belt-21-v2.webp"],
     colors: ["Black", "Brown"], sizes: ["30", "32", "34", "36", "38", "40"],
-    colorImages: { "Black": "light/p6-belt-mailed-black-1.webp", "Brown": "light/p6-belt-18-v2.webp" },
-    colorGalleries: { "Black": ["light/p6-belt-mailed-black-1.webp","light/p6-belt-mailed-black-2.webp"], "Brown": ["light/p6-belt-18-v2.webp","light/p6-belt-21-v2.webp"] },
+    colorImages: { "Black": "belts/p6-belt-mailed-black-1.webp", "Brown": "belts/p6-belt-18-v2.webp" },
+    colorGalleries: { "Black": ["belts/p6-belt-mailed-black-1.webp","belts/p6-belt-mailed-black-2.webp"], "Brown": ["belts/p6-belt-18-v2.webp","belts/p6-belt-21-v2.webp"] },
     badge: "-20%",
     desc: "Premium milled grain leather belt crafted for daily durability and understated elegance. Finished by hand with a solid buckle.",
     details: ["100% genuine milled leather", "Solid alloy buckle, nickel-free", "Hand-burnished edges", "Width: 35mm"] },
   { id: "belt-crocodile", name: "Crocodile Belt", cat: "belts",
-    price: 2000, oldPrice: 2500, img: "light/p6-belt-09-v2.webp",
-    gallery: ["light/p6-belt-09-v2.webp","light/p6-belt-10-v2.webp"],
+    price: 2000, oldPrice: 2500, img: "belts/p6-belt-09-v2.webp",
+    gallery: ["belts/p6-belt-09-v2.webp","belts/p6-belt-10-v2.webp"],
     colors: ["Black", "Deep Brown"], sizes: ["30", "32", "34", "36", "38", "40"],
-    colorImages: { "Black": "light/p6-belt-croc-black-1.webp", "Deep Brown": "light/p6-belt-09-v2.webp" },
-    colorGalleries: { "Black": ["light/p6-belt-croc-black-1.webp","light/p6-belt-croc-black-2.webp"], "Deep Brown": ["light/p6-belt-09-v2.webp","light/p6-belt-10-v2.webp"] },
+    colorImages: { "Black": "belts/p6-belt-croc-black-1.webp", "Deep Brown": "belts/p6-belt-09-v2.webp" },
+    colorGalleries: { "Black": ["belts/p6-belt-croc-black-1.webp","belts/p6-belt-croc-black-2.webp"], "Deep Brown": ["belts/p6-belt-09-v2.webp","belts/p6-belt-10-v2.webp"] },
     badge: "-20%",
     desc: "Distinctive textured crocodile emboss on full-grain leather hide. A statement dress belt for formal wear and crisp tailoring.",
     details: ["Full-grain embossed leather", "Polished silver-tone buckle", "Double-stitched keeper loop", "Width: 35mm"] },
   { id: "belt-plain", name: "Plain Belt", cat: "belts",
-    price: 1300, oldPrice: 1650, img: "light/p6-belt-07-v2.webp",
-    gallery: ["light/p6-belt-07-v2.webp"],
+    price: 1300, oldPrice: 1650, img: "belts/p6-belt-07-v2.webp",
+    gallery: ["belts/p6-belt-07-v2.webp"],
     colors: ["Jet Black"], sizes: ["30", "32", "34", "36", "38", "40"],
     badge: "-21%",
     desc: "Clean, timeless smooth finish plain leather belt. A versatile daily essential that pairs seamlessly with trousers or denim.",
     details: ["Smooth genuine cowhide leather", "Classic matte finish buckle", "Hand-stitched keeper loop", "Width: 35mm"] },
   { id: "belt-lemination", name: "Lemination Belt", cat: "belts",
-    price: 1100, oldPrice: 1400, img: "light/p6-belt-27-v2.webp",
-    gallery: ["light/p6-belt-27-v2.webp","light/p6-belt-lemination-brown-2.webp"],
+    price: 1100, oldPrice: 1400, img: "belts/p6-belt-27-v2.webp",
+    gallery: ["belts/p6-belt-27-v2.webp","belts/p6-belt-lemination-brown-2.webp"],
     colors: ["Brown", "Black"], sizes: ["30", "32", "34", "36", "38", "40"],
-    colorImages: { "Brown": "light/p6-belt-27-v2.webp", "Black": "light/p6-belt-22-v2.webp" },
+    colorImages: { "Brown": "belts/p6-belt-27-v2.webp", "Black": "belts/p6-belt-22-v2.webp" },
     colorGalleries: {
-      "Brown": ["light/p6-belt-27-v2.webp","light/p6-belt-lemination-brown-2.webp"],
-      "Black": ["light/p6-belt-22-v2.webp","light/p6-belt-lemination-black-2.webp"]
+      "Brown": ["belts/p6-belt-27-v2.webp","belts/p6-belt-lemination-brown-2.webp"],
+      "Black": ["belts/p6-belt-22-v2.webp","belts/p6-belt-lemination-black-2.webp"]
     },
     badge: "-21%",
     desc: "Sleek laminated protective finish that resists scuffs, moisture, and daily wear. Long-lasting, sturdy, and easy to maintain.",
@@ -114,7 +114,7 @@ LEATHER_PRODUCTS.forEach(p => p.section = "leathers");
 const PRODUCTS = [...LEATHER_PRODUCTS];
 
 const LEATHER_CATS = {
-  belts:   { name: "Belts",        tag: "Cut to last a lifetime", img: "light/p6-belt-07-v2.webp" },
+  belts:   { name: "Belts",        tag: "Cut to last a lifetime", img: "belts/p6-belt-07-v2.webp" },
   wallets: { name: "Wallets",      tag: "Carry less, keep more",  img: "light/taj-wallet-1-closed-light.webp" },
 };
 const CATS = { ...LEATHER_CATS };
